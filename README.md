@@ -1,2 +1,2 @@
 # Digital-Voting-System
-A console-based Digital Voting System developed in C++ featuring voter registration, vote casting, duplicate vote prevention, candidate vote counting, result display, and winner announcement. Built using arrays, loops, functions, searching, and sorting.
+A beginner-friendly Digital Voting System developed in C++ using arrays, loops, functions, searching, and sorting. The system manages voter registration, vote casting, duplicate vote prevention, result display, and winner announcement through a console-based interface.
