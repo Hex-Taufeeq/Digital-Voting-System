@@ -281,5 +281,5 @@ void sortResults(string candidate[], string party[],
             }
         }
     }
-    cout << "Results Sorted Successfully.";
+    cout << "Results Sorted Succssfully.";
 }
